@@ -2,7 +2,7 @@
 src/
 assets/
 test/
-.eslintrc.js
+eslint.config.js
 babel.config.json
 webpack.config.js
 yarn.lock
