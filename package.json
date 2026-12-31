@@ -34,7 +34,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "nock": "^14.0.17",
     "style-loader": "^4.0.0",
-    "webpack": "^5.114.4",
+    "webpack": "^5.114.5",
     "webpack-cli": "^8.0.0"
   },
   "dependencies": {
